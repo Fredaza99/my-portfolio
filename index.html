@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frederico Azambuja - Full Stack Developer</title>
+    <meta name="description" content="Portfolio de Frederico Azambuja - Desenvolvedor Full Stack especializado em tecnologias modernas">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Fred Azambuja</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link" data-pt="Início" data-en="Home">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-pt="Sobre" data-en="About">Sobre</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link" data-pt="Skills" data-en="Skills">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link" data-pt="Projetos" data-en="Projects">Projetos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-pt="Contato" data-en="Contact">Contato</a>
+                </li>
+            </ul>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="lang-toggle" aria-label="Switch language">
+                    <span class="lang-text">EN</span>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="greeting" data-pt="Olá, eu sou" data-en="Hello, I'm">Olá, eu sou</span>
+                        <span class="name">Frederico Azambuja</span>
+                        <span class="role" data-pt="Full Stack Developer" data-en="Full Stack Developer">Full Stack Developer</span>
+                    </h1>
+                    <p class="hero-description" data-pt="Transformo ideias em experiências digitais incríveis. Especializado em desenvolvimento web moderno com foco em performance, usabilidade e código limpo." data-en="I transform ideas into incredible digital experiences. Specialized in modern web development with focus on performance, usability and clean code.">
+                        Transformo ideias em experiências digitais incríveis. 
+                        Especializado em desenvolvimento web moderno com foco em 
+                        performance, usabilidade e código limpo.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary" data-pt="Ver Projetos" data-en="View Projects">Ver Projetos</a>
+                        <a href="#contact" class="btn btn-secondary" data-pt="Entrar em Contato" data-en="Get In Touch">Entrar em Contato</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-elements">
+                        <div class="tech-orb orb-1">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div class="tech-orb orb-2">
+                            <i class="fab fa-node-js"></i>
+                        </div>
+                        <div class="tech-orb orb-3">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <div class="tech-orb orb-4">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <div class="tech-orb orb-5">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="tech-orb orb-6">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                    </div>
+                    <div class="central-avatar">
+                        <div class="avatar-ring ring-1"></div>
+                        <div class="avatar-ring ring-2"></div>
+                        <div class="avatar-ring ring-3"></div>
+                        <div class="avatar-core">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="pulse-effect"></div>
+                    </div>
+                    <div class="connecting-lines">
+                        <svg class="connection-svg" viewBox="0 0 400 400">
+                            <path class="connection-path path-1" d="M200,200 L100,100" />
+                            <path class="connection-path path-2" d="M200,200 L300,100" />
+                            <path class="connection-path path-3" d="M200,200 L350,200" />
+                            <path class="connection-path path-4" d="M200,200 L300,300" />
+                            <path class="connection-path path-5" d="M200,200 L100,300" />
+                            <path class="connection-path path-6" d="M200,200 L50,200" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header creative-header">
+                <div class="title-decoration">
+                    <div class="wave-line"></div>
+                    <h2 class="section-title" data-pt="Sobre Mim" data-en="About Me">Sobre Mim</h2>
+                    <div class="wave-line reverse"></div>
+                </div>
+                <p class="section-subtitle" data-pt="Conheça minha jornada e paixão pelo desenvolvimento" data-en="Discover my journey and passion for development">Conheça minha jornada e paixão pelo desenvolvimento</p>
+            </div>
+            <div class="about-content">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <div class="personal-story">
+                            <h3 data-pt="Minha História" data-en="My Story">Minha História</h3>
+                            <p data-pt="Sou um desenvolvedor full stack apaixonado por tecnologia e inovação. Com mais de 3 anos de experiência no mercado, dedico-me a criar soluções digitais que fazem a diferença na vida das pessoas." data-en="I'm a full stack developer passionate about technology and innovation. With over 3 years of market experience, I dedicate myself to creating digital solutions that make a difference in people's lives.">
+                                Sou um desenvolvedor full stack apaixonado por tecnologia e inovação. Com mais de 3 anos de experiência no mercado, dedico-me a criar soluções digitais que fazem a diferença na vida das pessoas.
+                            </p>
+                            
+                            <p data-pt="Minha jornada começou com curiosidade sobre como as coisas funcionam por trás das telas. Hoje, transformo ideias complexas em interfaces intuitivas e sistemas robustos, sempre priorizando a experiência do usuário e a qualidade do código." data-en="My journey began with curiosity about how things work behind the screens. Today, I transform complex ideas into intuitive interfaces and robust systems, always prioritizing user experience and code quality.">
+                                Minha jornada começou com curiosidade sobre como as coisas funcionam por trás das telas. Hoje, transformo ideias complexas em interfaces intuitivas e sistemas robustos, sempre priorizando a experiência do usuário e a qualidade do código.
+                            </p>
+                            
+                            <p data-pt="Acredito que a tecnologia deve ser uma ponte entre problemas e soluções, e é isso que me motiva todos os dias: criar produtos que não apenas funcionem bem, mas que também inspirem e facilitem a vida das pessoas." data-en="I believe technology should be a bridge between problems and solutions, and that's what motivates me every day: creating products that not only work well, but also inspire and make people's lives easier.">
+                                Acredito que a tecnologia deve ser uma ponte entre problemas e soluções, e é isso que me motiva todos os dias: criar produtos que não apenas funcionem bem, mas que também inspirem e facilitem a vida das pessoas.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-info">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3 data-pt="Desenvolvedor Full Stack" data-en="Full Stack Developer">Desenvolvedor Full Stack</h3>
+                                <p data-pt="Especializado em criar soluções completas do frontend ao backend" data-en="Specialized in creating complete solutions from frontend to backend">Especializado em criar soluções completas do frontend ao backend</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3 data-pt="Inovação & Criatividade" data-en="Innovation & Creativity">Inovação & Criatividade</h3>
+                                <p data-pt="Transformo ideias em experiências digitais únicas e impactantes" data-en="I transform ideas into unique and impactful digital experiences">Transformo ideias em experiências digitais únicas e impactantes</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3 data-pt="Foco no Usuário" data-en="User-Focused">Foco no Usuário</h3>
+                                <p data-pt="Desenvolvimento centrado na experiência e necessidades do usuário" data-en="Development centered on user experience and needs">Desenvolvimento centrado na experiência e necessidades do usuário</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header creative-header">
+                <div class="title-decoration">
+                    <div class="wave-line"></div>
+                    <h2 class="section-title" data-pt="Habilidades Técnicas" data-en="Technical Skills">Habilidades Técnicas</h2>
+                    <div class="wave-line reverse"></div>
+                </div>
+                <p class="section-subtitle" data-pt="Tecnologias e ferramentas que domino" data-en="Technologies and tools I master">Tecnologias e ferramentas que domino</p>
+            </div>
+            <div class="skills-showcase">
+                <div class="skill-category skill-card-3d">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fas fa-palette"></i></div>
+                        <h3 class="category-title" data-pt="Frontend" data-en="Frontend">Frontend</h3>
+                        <div class="category-line"></div>
+                    </div>
+                    <div class="skills-constellation">
+                        <div class="skill-orb skill-primary" data-skill="React">
+                            <i class="fab fa-react"></i>
+                            <span class="skill-name">React</span>
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                        <div class="skill-orb skill-secondary" data-skill="Vue.js">
+                            <i class="fab fa-vuejs"></i>
+                            <span class="skill-name">Vue.js</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                        <div class="skill-orb skill-accent" data-skill="JavaScript">
+                            <i class="fab fa-js-square"></i>
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-level" data-level="95"></div>
+                        </div>
+                        <div class="skill-orb skill-primary" data-skill="HTML5">
+                            <i class="fab fa-html5"></i>
+                            <span class="skill-name">HTML5</span>
+                            <div class="skill-level" data-level="95"></div>
+                        </div>
+                        <div class="skill-orb skill-secondary" data-skill="CSS3">
+                            <i class="fab fa-css3-alt"></i>
+                            <span class="skill-name">CSS3</span>
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                        <div class="skill-orb skill-accent" data-skill="Sass">
+                            <i class="fab fa-sass"></i>
+                            <span class="skill-name">Sass</span>
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category skill-card-3d">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fas fa-server"></i></div>
+                        <h3 class="category-title" data-pt="Backend" data-en="Backend">Backend</h3>
+                        <div class="category-line"></div>
+                    </div>
+                    <div class="skills-constellation">
+                        <div class="skill-orb skill-primary" data-skill="Node.js">
+                            <i class="fab fa-node-js"></i>
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-level" data-level="88"></div>
+                        </div>
+                        <div class="skill-orb skill-secondary" data-skill="Python">
+                            <i class="fab fa-python"></i>
+                            <span class="skill-name">Python</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                        <div class="skill-orb skill-accent" data-skill="MongoDB">
+                            <i class="fas fa-database"></i>
+                            <span class="skill-name">MongoDB</span>
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                        <div class="skill-orb skill-primary" data-skill="PostgreSQL">
+                            <i class="fas fa-database"></i>
+                            <span class="skill-name">PostgreSQL</span>
+                            <div class="skill-level" data-level="75"></div>
+                        </div>
+                        <div class="skill-orb skill-secondary" data-skill="Express.js">
+                            <i class="fas fa-server"></i>
+                            <span class="skill-name">Express.js</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                        <div class="skill-orb skill-accent" data-skill="REST APIs">
+                            <i class="fas fa-cloud"></i>
+                            <span class="skill-name">REST APIs</span>
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category skill-card-3d">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fas fa-tools"></i></div>
+                        <h3 class="category-title" data-pt="Ferramentas" data-en="Tools">Ferramentas</h3>
+                        <div class="category-line"></div>
+                    </div>
+                    <div class="skills-constellation">
+                        <div class="skill-orb skill-primary" data-skill="Git">
+                            <i class="fab fa-git-alt"></i>
+                            <span class="skill-name">Git</span>
+                            <div class="skill-level" data-level="92"></div>
+                        </div>
+                        <div class="skill-orb skill-secondary" data-skill="Docker">
+                            <i class="fab fa-docker"></i>
+                            <span class="skill-name">Docker</span>
+                            <div class="skill-level" data-level="78"></div>
+                        </div>
+                        <div class="skill-orb skill-accent" data-skill="AWS">
+                            <i class="fab fa-aws"></i>
+                            <span class="skill-name">AWS</span>
+                            <div class="skill-level" data-level="70"></div>
+                        </div>
+                        <div class="skill-orb skill-primary" data-skill="CI/CD">
+                            <i class="fas fa-code-branch"></i>
+                            <span class="skill-name">CI/CD</span>
+                            <div class="skill-level" data-level="75"></div>
+                        </div>
+                        <div class="skill-orb skill-secondary" data-skill="Figma">
+                            <i class="fab fa-figma"></i>
+                            <span class="skill-name">Figma</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                        <div class="skill-orb skill-accent" data-skill="Terminal">
+                            <i class="fas fa-terminal"></i>
+                            <span class="skill-name">Terminal</span>
+                            <div class="skill-level" data-level="88"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-pt="Projetos em Destaque" data-en="Featured Projects">Projetos em Destaque</h2>
+                <p class="section-subtitle" data-pt="Alguns dos meus trabalhos mais recentes" data-en="Some of my most recent work">Alguns dos meus trabalhos mais recentes</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-pt="E-commerce Platform" data-en="E-commerce Platform">E-commerce Platform</h3>
+                        <p class="project-description" data-pt="Plataforma completa de e-commerce com painel administrativo, sistema de pagamentos e gestão de estoque." data-en="Complete e-commerce platform with admin panel, payment system and inventory management.">
+                            Plataforma completa de e-commerce com painel administrativo, 
+                            sistema de pagamentos e gestão de estoque.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-pt="Task Management App" data-en="Task Management App">Task Management App</h3>
+                        <p class="project-description" data-pt="Aplicativo de gerenciamento de tarefas com colaboração em tempo real e integração com calendários." data-en="Task management application with real-time collaboration and calendar integration.">
+                            Aplicativo de gerenciamento de tarefas com colaboração em tempo real 
+                            e integração com calendários.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-pt="Analytics Dashboard" data-en="Analytics Dashboard">Analytics Dashboard</h3>
+                        <p class="project-description" data-pt="Dashboard interativo para análise de dados com gráficos dinâmicos e relatórios personalizáveis." data-en="Interactive dashboard for data analysis with dynamic charts and customizable reports.">
+                            Dashboard interativo para análise de dados com gráficos dinâmicos 
+                            e relatórios personalizáveis.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">D3.js</span>
+                            <span class="tech-tag">Express</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-pt="Vamos Trabalhar Juntos?" data-en="Let's Work Together?">Vamos Trabalhar Juntos?</h2>
+                <p class="section-subtitle" data-pt="Entre em contato para discutir seu próximo projeto" data-en="Get in touch to discuss your next project">Entre em contato para discutir seu próximo projeto</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-pt="Email" data-en="Email">Email</h4>
+                            <p>frederico.azambuja@email.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-pt="LinkedIn" data-en="LinkedIn">LinkedIn</h4>
+                            <p>linkedin.com/in/frederico-azambuja</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-pt="GitHub" data-en="GitHub">GitHub</h4>
+                            <p>github.com/frederico-azambuja</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-pt="Localização" data-en="Location">Localização</h4>
+                            <p data-pt="Brasil" data-en="Brazil">Brasil</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Seu nome" data-placeholder-pt="Seu nome" data-placeholder-en="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Seu email" data-placeholder-pt="Seu email" data-placeholder-en="Your email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Assunto" data-placeholder-pt="Assunto" data-placeholder-en="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Sua mensagem" data-placeholder-pt="Sua mensagem" data-placeholder-en="Your message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-pt="Enviar Mensagem" data-en="Send Message">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Frederico Azambuja. Todos os direitos reservados.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
