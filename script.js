@@ -499,4 +499,172 @@ backToTopButton.addEventListener('mouseleave', () => {
     backToTopButton.style.transform = 'translateY(0) scale(1)';
 });
 
+// Project Gallery Modal Functionality
+const projectImages = {
+    listaonline: [
+        'img/listaonline.png',
+        'img/listaonline2.png'
+    ],
+    bravora: [
+        'img/bravora.png',
+        'img/bravora2.png',
+        'img/bravora3.png'
+    ],
+    pomotefa: [
+        'img/pomotefa.png',
+        'img/pomotefa2.png'
+    ],
+    panamerica: [
+        'img/panamerica.png',
+        'img/panamerica2.png',
+        'img/panamerica3.png'
+    ],
+    palmeira: [
+        'img/palmeira.png'
+        
+    ]
+};
+
+let currentProject = '';
+let currentSlide = 0;
+
+// Gallery Modal Elements
+const galleryModal = document.getElementById('gallery-modal');
+const modalClose = document.getElementById('modal-close');
+const carouselSlides = document.getElementById('carousel-slides');
+const carouselIndicators = document.getElementById('carousel-indicators');
+const prevBtn = document.getElementById('prev-btn');
+const nextBtn = document.getElementById('next-btn');
+
+// Open Gallery Modal
+function openGallery(projectId) {
+    currentProject = projectId;
+    currentSlide = 0;
+    
+    const images = projectImages[projectId] || [];
+    
+    if (images.length === 0) {
+        console.warn(`No images found for project: ${projectId}`);
+        return;
+    }
+    
+    // Clear previous content
+    carouselSlides.innerHTML = '';
+    carouselIndicators.innerHTML = '';
+    
+    // Create slides
+    images.forEach((imageSrc, index) => {
+        const slide = document.createElement('div');
+        slide.className = 'carousel-slide';
+        slide.innerHTML = `<img src="${imageSrc}" alt="Project ${projectId} - Image ${index + 1}">`;
+        carouselSlides.appendChild(slide);
+        
+        // Create indicator
+        const indicator = document.createElement('div');
+        indicator.className = `indicator ${index === 0 ? 'active' : ''}`;
+        indicator.addEventListener('click', () => goToSlide(index));
+        carouselIndicators.appendChild(indicator);
+    });
+    
+    // Show modal
+    galleryModal.style.display = 'block';
+    document.body.style.overflow = 'hidden';
+    
+    // Update carousel position
+    updateCarousel();
+}
+
+// Close Gallery Modal
+function closeGallery() {
+    galleryModal.style.display = 'none';
+    document.body.style.overflow = 'auto';
+}
+
+// Navigate to specific slide
+function goToSlide(slideIndex) {
+    const images = projectImages[currentProject] || [];
+    currentSlide = Math.max(0, Math.min(slideIndex, images.length - 1));
+    updateCarousel();
+}
+
+// Go to next slide
+function nextSlide() {
+    const images = projectImages[currentProject] || [];
+    currentSlide = (currentSlide + 1) % images.length;
+    updateCarousel();
+}
+
+// Go to previous slide
+function prevSlide() {
+    const images = projectImages[currentProject] || [];
+    currentSlide = (currentSlide - 1 + images.length) % images.length;
+    updateCarousel();
+}
+
+// Update carousel position and indicators
+function updateCarousel() {
+    const translateX = -currentSlide * 100;
+    carouselSlides.style.transform = `translateX(${translateX}%)`;
+    
+    // Update indicators
+    const indicators = carouselIndicators.querySelectorAll('.indicator');
+    indicators.forEach((indicator, index) => {
+        indicator.classList.toggle('active', index === currentSlide);
+    });
+}
+
+// Event Listeners for Gallery
+document.addEventListener('DOMContentLoaded', function() {
+    // Gallery button clicks
+    const galleryBtns = document.querySelectorAll('.gallery-btn');
+    galleryBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const projectId = btn.getAttribute('data-project');
+            openGallery(projectId);
+        });
+    });
+    
+    // Modal close events
+    if (modalClose) {
+        modalClose.addEventListener('click', closeGallery);
+    }
+    
+    // Navigation buttons
+    if (prevBtn) {
+        prevBtn.addEventListener('click', prevSlide);
+    }
+    
+    if (nextBtn) {
+        nextBtn.addEventListener('click', nextSlide);
+    }
+    
+    // Close modal when clicking outside
+    if (galleryModal) {
+        galleryModal.addEventListener('click', (e) => {
+            if (e.target === galleryModal) {
+                closeGallery();
+            }
+        });
+    }
+    
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+        if (galleryModal.style.display === 'block') {
+            switch(e.key) {
+                case 'Escape':
+                    closeGallery();
+                    break;
+                case 'ArrowLeft':
+                    prevSlide();
+                    break;
+                case 'ArrowRight':
+                    nextSlide();
+                    break;
+            }
+        }
+    });
+});
+
 console.log('Portfolio JavaScript loaded successfully! 🚀');
